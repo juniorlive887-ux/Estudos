@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Estudos de Lógica e Estruturas de Dados em Python
 
 Repositório de estudos práticos de **Lógica de Programação**, **Algoritmos** e **Estruturas de Dados** em Python, desenvolvido durante a graduação em **Análise e Desenvolvimento de Sistemas (ADS)**.
@@ -6,7 +5,7 @@ Repositório de estudos práticos de **Lógica de Programação**, **Algoritmos*
 ## Estrutura do Projeto
 
 ```text
-ads-algoritmos-python/
+Estudos/
 ├── src/
 │   ├── logica/
 │   │   ├── basicos.py          # Fatorial, Fibonacci, primos, palíndromo, FizzBuzz
@@ -39,7 +38,3 @@ python -m unittest discover -s tests -v
 - Algoritmos clássicos de busca e ordenação
 - Estruturas lineares: Pilha (LIFO), Fila (FIFO) e Lista Encadeada
 - Testes automatizados com `unittest`
-=======
-# Estudos
-Estudos
->>>>>>> dcc43f61307be74017a4a2a07256a8ff3a671bab
